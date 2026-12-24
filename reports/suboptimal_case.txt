@@ -1,0 +1,3 @@
+Kasus terburuk: preset B, pair 3 (2, 2) -> (18, 18)
+Algoritma greedy: biaya 67.51, 110.96% di atas A*.
+Penjelasan: Greedy hanya melihat h(n) (jarak ke tujuan) dan mengabaikan g(n), sehingga tertarik lurus ke tujuan walau melewati zona mahal.

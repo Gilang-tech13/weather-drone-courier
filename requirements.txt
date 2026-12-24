@@ -1,0 +1,4 @@
+pygame>=2.5
+numpy>=1.24
+matplotlib>=3.7
+# networkx>=3.0  # opsional, hanya untuk validasi A*
